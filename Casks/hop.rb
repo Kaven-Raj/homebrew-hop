@@ -1,6 +1,6 @@
 cask "hop" do
-  version "0.2.0"
-  sha256 "c556d4f6cadb3198f7a68ed76017a364aa5b25876b8c073ef6837d9837faa4b5"
+  version "0.2.1"
+  sha256 "63c75efc51b07011f017f6632fcdd5d72239e14c2baaa5953e9f0c5a73f70906"
 
   url "https://github.com/Kaven-Raj/hop/releases/download/v#{version}/Hop-#{version}.zip"
   name "Hop"
